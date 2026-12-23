@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ورود به حساب کاربری</title>
+<style>
+@font-face{font-family:IRANSansWeb;src:local("IRANSansWeb")}
+@font-face{font-family:IRANSansWeb;src:local("IRANSansWeb Bold"),local("IRANSansWeb_Bold"),local("IRANSansWeb-Bold");font-weight:700 900}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 10% 10%,#e6e1ff,transparent 55%),radial-gradient(ellipse at 95% 95%,#e2eaff,transparent 55%),#f7f7ff;color:#201d39;font:14px IRANSansWeb,Tahoma,sans-serif}
+main{width:min(420px,100%);background:white;border-radius:26px;overflow:hidden;box-shadow:0 24px 70px #37268c1a,0 2px 6px #39299508}
+.art{width:100%;display:block}
+section,form{padding:26px clamp(22px,7vw,38px) 34px}
+h1{text-align:center;font-size:25px;margin:0 0 5px;font-weight:800}
+p{text-align:center;color:#76728a;margin:0 0 24px}
+label{display:block;margin:17px 0 7px;font-weight:500}
+.field{position:relative;display:flex;align-items:center}
+.field svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.field>svg{position:absolute;right:15px;color:#89869f;pointer-events:none}
+input,button{font:inherit;border-radius:12px;height:50px}
+input{width:100%;padding:0 44px;border:1px solid #dddbea;color:#242039;direction:ltr;text-align:right;background:#fcfcff;font-size:16px}
+input::placeholder{font-size:13px;color:#9996ac;direction:rtl}
+input:focus{outline:3px solid #ece8ff;border-color:#7956ec}
+button{cursor:pointer;border:0}
+#eye{position:absolute;left:0;width:44px;display:grid;place-items:center;background:transparent;color:#817e99}
+#eye:hover,#eye[aria-pressed=true]{color:#6741e8}
+.primary{width:100%;margin-top:26px;background:#6743e6;color:white;font-size:16px;font-weight:700;box-shadow:0 6px 14px #6743e632}
+.primary:hover{background:#5431ce}
+button:disabled{opacity:.65}
+#msg{color:#ab2647;text-align:center;padding:0 20px 20px}
+#msg:empty{display:none}
+
+body{background:radial-gradient(ellipse at 45% 38%,#6755ab,#252353 64%,#10132e);isolation:isolate;position:relative;overflow-x:clip}
+body:before,body:after{content:"";position:absolute;z-index:-1;border-radius:50%;box-shadow:inset -16px -22px 40px #18065170,0 32px 52px #120d4d70}
+body:before{width:min(29vw,305px);aspect-ratio:1;left:max(3%,50% - 430px);top:10%;background:radial-gradient(circle at 29% 22%,#fff8fe,#dfadff 12%,#8754fa 44%,#392692 74%,#bfafff)}
+body:after{width:min(19vw,204px);aspect-ratio:1;right:max(3%,50% - 350px);bottom:12%;background:radial-gradient(circle at 32% 22%,white,#99efff 12%,#5181fe 46%,#3435a2 72%,#998eff)}
+main{border:1px solid #ffffffab;box-shadow:0 2px #ebeaff,0 5px #ccc9f4,0 9px #9993cb,0 38px 65px #09052399;transform:perspective(1100px) rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .18s ease-out}
+.field input{box-shadow:inset 0 2px 5px #32235c10}
+.primary{background:linear-gradient(#8763ff,#6036da);box-shadow:0 5px #402599,0 11px 17px #5736cc40}
+.primary:active{transform:translateY(4px);box-shadow:0 1px #402599}
+@media(max-width:600px){body:before{top:1%;left:1%}body:after{right:1%;bottom:1%}}
+</style>
+<main>
+<svg class="art" viewBox="0 0 420 146" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#7662ed"/><stop offset="1" stop-color="#ffc7de"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H420V146H0Z"/>
+<circle cx="285" cy="92" r="46" fill="#fff" opacity=".16"/>
+<circle cx="285" cy="92" r="33" fill="#fff0d9"/>
+<path fill="#a18ae7" d="M0 90L67 66 115 102 196 77 291 117 382 69 420 89V146H0"/>
+<path fill="#735ad6" d="M0 68Q38 75 103 108T251 121L420 78V146H0"/>
+<path fill="#523cb5" d="M0 99Q87 139 208 121T420 96V146H0"/>
+<path fill="#392990" d="M0 108Q80 109 181 133T420 113V146H0"/>
+<path stroke="white" fill="none" stroke-dasharray="4 5" d="M-5 81Q64 111 95 62C119 19 53 51 96 69Q119 78 155 56"/>
+<path fill="white" d="M138 44L206 21 177 78 163 57Z"/>
+<path fill="#c4baff" d="M206 21L163 57 162 75 171 61Z"/>
+<path fill="#8974ed" d="M162 75L171 61 174 68Z"/>
+<path fill="white" d="M54 25l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM347 33l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM238 53l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
+</svg>
+<form hidden>
+<h1>خوش اومدی!</h1>
+<p>برای ورود به حسابت، مشخصاتت رو وارد کن.</p>
+<label for="user">نام کاربری</label>
+<div class="field"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0116 0"/></svg><input id="user" required autocomplete="username" placeholder="نام کاربری"></div>
+<label for="pass">رمز عبور</label>
+<div class="field"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0110 0v3M12 15v2"/></svg><input id="pass" required type="password" autocomplete="current-password" placeholder="رمز عبور">
+<button id="eye" type="button" aria-label="نمایش رمز عبور" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+<button class="primary">ورود</button>
+</form>
+<section hidden><h1>سلام <bdi></bdi> 👋</h1><p>وارد حساب کاربری‌ت شدی.</p><button class="primary" id="logout">خروج از حساب</button></section>
+<div id="msg" role="alert">در حال بررسی وضعیت ورود…</div>
+</main>
+<script>
+const $=s=>document.querySelector(s),form=$('form'),panel=$('section'),pwd=$('#pass'),eye=$('#eye'),msg=$('#msg')
+eye.onclick=()=>{
+ pwd.type=pwd.type==='password'?'text':'password'
+ eye.setAttribute('aria-pressed',pwd.type==='text')
+}
+async function request(body){
+ msg.textContent=''
+ const buttons=document.querySelectorAll('button')
+ buttons.forEach(b=>b.disabled=true)
+ try{
+ const r=await fetch('/api/auth',body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})
+ if(r.status===503)throw Error('تنظیمات ورود روی سرور کامل نیست.')
+ if(!r.ok&&r.status!==401)throw Error()
+ const data=await r.json()
+ form.hidden=!!data.user
+ panel.hidden=!data.user
+ $('bdi').textContent=data.user||''
+ if(body&&r.status===401)msg.textContent='نام کاربری یا رمز عبور اشتباهه.'
+ if(data.user){form.reset();pwd.type='password';eye.setAttribute('aria-pressed','false')}
+ }catch(e){if(panel.hidden)form.hidden=false;msg.textContent=e.message.startsWith('تنظیمات')?e.message:'ارتباط با سرور برقرار نشد. دوباره امتحان کن.'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+}
+form.onsubmit=e=>{e.preventDefault();request({user:$('#user').value.trim(),password:pwd.value})}
+$('#logout').onclick=()=>request({logout:true})
+request()
+
+const card=$('main')
+const tilt=matchMedia('(hover:hover) and (min-width:700px) and (prefers-reduced-motion:no-preference)')
+card.onpointermove=e=>{
+ if(!tilt.matches)return
+ const box=card.getBoundingClientRect()
+ card.style.setProperty('--x',(0.5-(e.clientY-box.top)/box.height)*5+'deg')
+ card.style.setProperty('--y',((e.clientX-box.left)/box.width-0.5)*6+'deg')
+}
+card.onpointerleave=tilt.onchange=()=>{card.style.removeProperty('--x');card.style.removeProperty('--y')}
+</script>
+</html>
